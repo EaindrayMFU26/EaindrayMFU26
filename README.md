@@ -53,6 +53,12 @@ I designed and built an autonomous mobile robot and a robotic arm from scratch, 
 
 ---
 
+## 📦 Open Source Contributions
+
+- 🔀 **[ros-tooling/topic_tools #162](https://github.com/ros-tooling/topic_tools/pull/162)** (merged, Dec 2026): fixed the docs for configuring the ROS 2 `mux`, `demux` and `throttle` nodes and added a tested example that loads them as components, resolving user-reported issue [#128](https://github.com/ros-tooling/topic_tools/issues/128).
+
+---
+
 ## 🏆 Achievements
 
 - 🚀 **Fast Track Award, TED Venture Catalyst 2026 (Northern Region)**: with CareMind, one of two MFU teams to win in a field of 23
