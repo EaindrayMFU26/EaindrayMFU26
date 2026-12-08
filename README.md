@@ -55,6 +55,8 @@ I designed and built an autonomous mobile robot and a robotic arm from scratch, 
 
 ## 📦 Open Source Contributions
 
+- 🔀 **[autowarefoundation/openadkit #260](https://github.com/autowarefoundation/openadkit/pull/260)** (merged, Dec 2026): fixed five usability bugs in the `openadkit` CLI, which deploys the Autoware self-driving stack in containers: `~` in the install path, commands listed twice in help, a missing `--version`, the data check printing its report after its errors when piped, and download sizes shown as raw byte counts. Each fix has a regression test.
+- 🔀 **[autowarefoundation/openadkit #261](https://github.com/autowarefoundation/openadkit/pull/261)** (merged, Dec 2026): made the same CLI catch kit mistakes it used to pass over silently: `openadkit build` now accepts a kit's own folder, it warns about config files in folders it never reads and deployment files in the wrong place, and `openadkit clean` lists the other deployments that still use shared data before deleting it.
 - 🔀 **[ros-tooling/topic_tools #162](https://github.com/ros-tooling/topic_tools/pull/162)** (merged, Dec 2026): fixed the docs for configuring the ROS 2 `mux`, `demux` and `throttle` nodes and added a tested example that loads them as components, resolving user-reported issue [#128](https://github.com/ros-tooling/topic_tools/issues/128).
 
 ---
