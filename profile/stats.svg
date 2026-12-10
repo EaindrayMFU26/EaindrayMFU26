@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Eaindray Iscoding&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 67, Total PRs: 32, Total Issues: 6, Contributed to (last year): 20</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 67, Total PRs: 36, Total Issues: 6, Contributed to (last year): 22</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 202.7965959624191;
+        stroke-dashoffset: 200.62163953873193;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >32</text>
+      >36</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >20</text>
+      >22</text>
     </g>
   </g>
     </svg>
